@@ -14,7 +14,7 @@ FitPlanHub connects **trainers** and **users** on a single platform:
 * Access to plan details is controlled based on subscription status
 * Personalized feed based on followed trainers
 
-The project follows **clean separation of backend & frontend logic** and is aligned fully with the requirements provided in the task PDF.
+The project follows **clean separation of backend & frontend logic** and is aligned fully with the requirements .
 
 ---
 
@@ -47,7 +47,7 @@ The project follows **clean separation of backend & frontend logic** and is alig
 FITPLANHUB_TRUEIGTECH/
 │
 ├── backend/
-│   
+│  
 │   ├── instance/
 │   │   └── database.db              # SQLite database
 │   │
@@ -86,6 +86,10 @@ FITPLANHUB_TRUEIGTECH/
 │   └── requirements.txt              # Python dependencies
 │
 └── README.md
+```
+
+```
+---
 
 ## 🔐 Authentication & Roles
 
