@@ -1,0 +1,82 @@
+/* Minimal responsive styles for FitPlanHub */
+* { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+body { font-family: Inter, Arial, Helvetica, sans-serif; margin:0; background:#f5f7fb; color:#0f172a }
+.navbar { background:#0b1220; color:#fff; padding:14px 0; box-shadow: 0 2px 6px rgba(2,6,23,0.08) }
+.nav-container { max-width:none; width:100%; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:0 40px }
+.nav-left { display:flex; align-items:center; gap:12px }
+.nav-title { margin:0; font-size:20px; font-weight:700; color:#fff }
+.nav-tag { color:#9ca3af; font-size:12px }
+.nav-links a { color:#e6eef8; margin-left:12px; text-decoration:none }
+.nav-links a.btn { margin-left:16px }
+.container.wide { max-width:none; width:calc(100% - 160px); margin:28px auto; padding:0 40px }
+.plans-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:22px }
+.plan-card { background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(13,27,40,0.06); border: 1px solid rgba(15, 23, 42, 0.04) }
+.plan-card h3 { margin:0 0 6px; font-size:16px }
+.plan-card p { margin:6px 0; color:#475569 }
+.btn { padding:9px 14px; border:none; background:#2563eb; color:#fff; border-radius:8px; cursor:pointer; font-weight:600 }
+.btn.btn-sm { padding:6px 10px; font-size:13px }
+.btn-secondary { background:#6b7280 }
+.btn-danger { background:#ef4444 }
+.auth-form { max-width:480px; margin:40px auto; background:#fff; padding:22px; border-radius:12px; box-shadow:0 6px 20px rgba(2,6,23,0.06) }
+.form-group { margin-bottom:14px }
+label { display:block; margin-bottom:8px; color:#0b1220 }
+input, textarea, select { width:100%; padding:10px; border:1px solid #e6eef8; border-radius:8px; background:#fff }
+.plans-grid .plan-card p { margin:6px 0 }
+.feed-container { display:flex; flex-direction:column; gap:12px }
+
+/* Hero */
+.hero { background: linear-gradient(135deg,#082032 0%,#0b2b4b 100%); color:#fff; padding:34px; border-radius:12px; margin-bottom:22px }
+.hero .hero-content { display:grid; grid-template-columns:1fr 560px; gap:36px; align-items:center }
+.hero-text { }
+.hero-media { width:560px; flex:0 0 560px }
+.hero h2 { margin:0 0 10px; font-size:28px; line-height:1.1 }
+.lead { color:#cfe6ff; margin-bottom:14px }
+.hero .hero-cta { display:flex; gap:12px; margin-bottom:12px }
+.hero-bullets { margin:12px 0 0 0; padding-left:18px; color:#dbeffe }
+.hero-bullets li { margin-bottom:6px }
+
+.features { margin-top:22px }
+.features-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:12px }
+.feature-card { background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.04) }
+.feature-card h4 { margin:0 0 6px }
+.feature-card p { margin:0; color:#475569 }
+
+.how-it-works { margin-top:26px }
+.steps { display:flex; gap:14px; margin-top:12px }
+.step { background:#fff; padding:14px; border-radius:10px; flex:1; box-shadow:0 6px 18px rgba(2,6,23,0.04); text-align:center }
+.step strong { display:block; font-size:18px; color:#0b1220 }
+
+.testimonials { margin-top:26px }
+.testimonials-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px }
+.testimonial { background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.04) }
+.testimonial p { margin:0 0 8px }
+.testimonial small { color:#6b7280 }
+
+footer { margin-top:32px; color:#64748b }
+.footer-inner { max-width:1200px; margin:20px auto; padding:12px 20px; display:flex; justify-content:space-between; align-items:center }
+
+/* Buttons and states */
+.btn:hover { opacity:0.96 }
+.btn-primary { background:#2563eb }
+.message { margin-top:12px; color:#dc2626 }
+
+@media (max-width:1400px) {
+	.container.wide { width:calc(100% - 80px); padding:0 24px }
+	.hero .hero-content { grid-template-columns:1fr 420px }
+	.hero-media { width:420px }
+	.features-grid { grid-template-columns:repeat(3,1fr) }
+	.testimonials-grid { grid-template-columns:repeat(2,1fr) }
+}
+
+@media (max-width:980px) {
+	.hero .hero-content { display:flex; flex-direction:column }
+	.features-grid { grid-template-columns:repeat(2,1fr) }
+	.testimonials-grid { grid-template-columns:1fr }
+}
+
+@media (max-width:640px) {
+	.features-grid { grid-template-columns:1fr }
+	.hero-media { width:100%; }
+	.container.wide { width:calc(100% - 32px); padding:0 16px }
+}

@@ -1,0 +1,26 @@
+{
+  "info": {
+    "name": "FitPlanHub API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{ \"name\": \"Demo\", \"email\": \"demo@user.com\", \"password\": \"pass123\", \"role\": \"USER\" }" },
+        "url": { "raw": "http://127.0.0.1:5000/signup", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["signup"] }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{ \"email\": \"demo@user.com\", \"password\": \"pass123\" }" },
+        "url": { "raw": "http://127.0.0.1:5000/login", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["login"] }
+      }
+    }
+  ]
+}

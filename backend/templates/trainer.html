@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trainer Dashboard - FitPlanHub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">FitPlanHub</h1>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="#" id="logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>Create New Plan</h2>
+        <form id="createPlanForm" class="plan-form">
+            <div class="form-group">
+                <label for="title">Title:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="price">Price ($):</label>
+                <input type="number" id="price" name="price" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="duration">Duration (days):</label>
+                <input type="number" id="duration" name="duration" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Create Plan</button>
+        </form>
+
+        <h2>My Plans</h2>
+        <div id="myPlans" class="plans-grid">
+            <!-- Plans will be loaded here -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/trainer.js') }}"></script>
+</body>
+</html>

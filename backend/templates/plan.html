@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Details - FitPlanHub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">FitPlanHub</h1>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/user" id="dashboardLink">Dashboard</a>
+                <a href="#" id="logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="planDetails" class="plan-details">
+            <!-- Plan details will be loaded here -->
+        </div>
+
+        <div id="subscriptionSection">
+            <!-- Subscribe button or access message -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/plan.js') }}"></script>
+</body>
+</html>

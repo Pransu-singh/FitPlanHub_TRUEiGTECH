@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - FitPlanHub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">FitPlanHub</h1>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="#" id="logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="userStatus" class="user-status"></div>
+        <h2>Your Personalized Feed</h2>
+        <div id="feed" class="feed-container">
+            <!-- Plans from followed trainers will be loaded here -->
+        </div>
+
+        <h2>All Available Plans</h2>
+        <div id="allPlans" class="plans-grid">
+            <!-- All plans will be loaded here -->
+        </div>
+
+        <h2>Trainers You Follow</h2>
+        <div id="followedTrainers" class="trainers-list">
+            <!-- Followed trainers will be loaded here -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/user.js') }}"></script>
+</body>
+</html>
