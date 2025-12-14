@@ -247,7 +247,7 @@ This project is created for educational and assessment purposes.
 
 ## 👤 Author
 
-**Thakur**
+**Pransu Singh**
 FitPlanHub – TRUEiGTECH Task Submission
 
 ---
