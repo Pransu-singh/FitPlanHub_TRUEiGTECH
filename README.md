@@ -47,7 +47,7 @@ The project follows **clean separation of backend & frontend logic** and is alig
 FITPLANHUB_TRUEIGTECH/
 │
 ├── backend/
-│   ├── __pycache__/
+│   
 │   ├── instance/
 │   │   └── database.db              # SQLite database
 │   │
