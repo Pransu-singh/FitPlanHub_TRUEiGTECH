@@ -88,8 +88,7 @@ FITPLANHUB_TRUEIGTECH/
 └── README.md
 ```
 
-```
----
+ 
 
 ## 🔐 Authentication & Roles
 
